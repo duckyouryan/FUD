@@ -1,0 +1,574 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1043F8E76DCB4C8B8CDB2F48 /* ClientDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4ADB2AF051C49C28C69A90B /* ClientDiscovery.swift */; };
+		1A2B3C4D5E6F708192A0B0C1 /* DNSTXTQuery.c in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F708192A0B0C2 /* DNSTXTQuery.c */; };
+		1A2B3C4D5E6F708192A0B0D1 /* DNSAddrsQuery.c in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F708192A0B0D2 /* DNSAddrsQuery.c */; };
+		FA9A76E02FF90C9600289125 /* StreamSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76CE2FF90C9600289125 /* StreamSettings.swift */; };
+		FA9A76E12FF90C9600289125 /* Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76D22FF90C9600289125 /* Protocol.swift */; };
+		FA9A76E32FF90C9600289125 /* VideoEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76C72FF90C9600289125 /* VideoEncoder.swift */; };
+		FA9A76E42FF90C9600289125 /* FUDApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76BB2FF90C9600289125 /* FUDApp.swift */; };
+		FA9A76E52FF90C9600289125 /* NetworkServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76D12FF90C9600289125 /* NetworkServer.swift */; };
+		FA9A76E62FF90C9600289125 /* ConnectedClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76CA2FF90C9600289125 /* ConnectedClient.swift */; };
+		FA9A76E72FF90C9600289125 /* StreamingPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76C52FF90C9600289125 /* StreamingPipeline.swift */; };
+		FA9A76E82FF90C9600289125 /* DisplayInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76CC2FF90C9600289125 /* DisplayInfo.swift */; };
+		FA9A76E92FF90C9600289125 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76D82FF90C9600289125 /* NotificationService.swift */; };
+		FA9A76EA2FF90C9600289125 /* ScreenCapturerCGDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76BF2FF90C9600289125 /* ScreenCapturerCGDisplay.swift */; };
+		FA9A76EB2FF90C9600289125 /* KnownDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76CD2FF90C9600289125 /* KnownDevice.swift */; };
+		FA9A76EC2FF90C9600289125 /* BetterDisplayService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76D52FF90C9600289125 /* BetterDisplayService.swift */; };
+		FA9A76ED2FF90C9600289125 /* DeviceStreamSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76CB2FF90C9600289125 /* DeviceStreamSettings.swift */; };
+		FA9A76EE2FF90C9600289125 /* DeviceSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76BA2FF90C9600289125 /* DeviceSettingsView.swift */; };
+		FA9A76EF2FF90C9600289125 /* NetworkInterfaces.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76D72FF90C9600289125 /* NetworkInterfaces.swift */; };
+		FA9A76F12FF90C9600289125 /* ClientState.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76C92FF90C9600289125 /* ClientState.swift */; };
+		FA9A76F22FF90C9600289125 /* ServerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76C42FF90C9600289125 /* ServerController.swift */; };
+		FA9A76F32FF90C9600289125 /* ClientSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76DA2FF90C9600289125 /* ClientSession.swift */; };
+		FA9A76F42FF90C9600289125 /* ScreenCapturerFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76C02FF90C9600289125 /* ScreenCapturerFactory.swift */; };
+		FA9A76F52FF90C9600289125 /* ScreenCapturerSCKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76C12FF90C9600289125 /* ScreenCapturerSCKit.swift */; };
+		FA9A76F62FF90C9600289125 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76BC2FF90C9600289125 /* MainView.swift */; };
+		FA9A76F72FF90C9600289125 /* ScreenCapturing.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76C22FF90C9600289125 /* ScreenCapturing.swift */; };
+		FA9A76F82FF90C9600289125 /* WindowManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76BD2FF90C9600289125 /* WindowManager.swift */; };
+		FA9A76F92FF90C9600289125 /* DeviceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A76D62FF90C9600289125 /* DeviceManager.swift */; };
+		FA9A76FA2FF90C9600289125 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA9A76DC2FF90C9600289125 /* Assets.xcassets */; };
+		FA9A76FB2FF90C9600289125 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = FA9A76DE2FF90C9600289125 /* Localizable.xcstrings */; };
+		FA9A77012FF90C9600289125 /* EncoderConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A77022FF90C9600289125 /* EncoderConfig.swift */; };
+		FA9A77022FF90C9600289202 /* VideoCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A77012FF90C9600289201 /* VideoCodec.swift */; };
+		FA9A77032FF90C9600289125 /* VideoEncoding.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A77042FF90C9600289125 /* VideoEncoding.swift */; };
+		FA9A77072FF90C9600289125 /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9A77082FF90C9600289125 /* Log.swift */; };
+		FAAA00012FF90C9600289125 /* VirtualDisplayProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAAA00112FF90C9600289125 /* VirtualDisplayProviding.swift */; };
+		FAAA00022FF90C9600289125 /* CGVirtualDisplayService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAAA00122FF90C9600289125 /* CGVirtualDisplayService.swift */; };
+		FAAA00132FF90C9600289125 /* DeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAAA00032FF90C9600289125 /* DeviceInfo.swift */; };
+		FAB9520E302DA49D0061AA5A /* DeviceCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB9520F302DA49D0061AA5B /* DeviceCoordinator.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A2B3C4D5E6F708192A0B0C2 /* DNSTXTQuery.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = DNSTXTQuery.c; sourceTree = "<group>"; };
+		1A2B3C4D5E6F708192A0B0C3 /* DNSTXTQuery.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DNSTXTQuery.h; sourceTree = "<group>"; };
+		1A2B3C4D5E6F708192A0B0C4 /* FUD-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "FUD-Bridging-Header.h"; sourceTree = "<group>"; };
+		1A2B3C4D5E6F708192A0B0D2 /* DNSAddrsQuery.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = DNSAddrsQuery.c; sourceTree = "<group>"; };
+		1A2B3C4D5E6F708192A0B0D3 /* DNSAddrsQuery.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DNSAddrsQuery.h; sourceTree = "<group>"; };
+		C4ADB2AF051C49C28C69A90B /* ClientDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientDiscovery.swift; sourceTree = "<group>"; };
+		FA9A76BA2FF90C9600289125 /* DeviceSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSettingsView.swift; sourceTree = "<group>"; };
+		FA9A76BB2FF90C9600289125 /* FUDApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FUDApp.swift; sourceTree = "<group>"; };
+		FA9A76BC2FF90C9600289125 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		FA9A76BD2FF90C9600289125 /* WindowManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowManager.swift; sourceTree = "<group>"; };
+		FA9A76BF2FF90C9600289125 /* ScreenCapturerCGDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCapturerCGDisplay.swift; sourceTree = "<group>"; };
+		FA9A76C02FF90C9600289125 /* ScreenCapturerFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCapturerFactory.swift; sourceTree = "<group>"; };
+		FA9A76C12FF90C9600289125 /* ScreenCapturerSCKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCapturerSCKit.swift; sourceTree = "<group>"; };
+		FA9A76C22FF90C9600289125 /* ScreenCapturing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCapturing.swift; sourceTree = "<group>"; };
+		FA9A76C42FF90C9600289125 /* ServerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerController.swift; sourceTree = "<group>"; };
+		FA9A76C52FF90C9600289125 /* StreamingPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamingPipeline.swift; sourceTree = "<group>"; };
+		FA9A76C72FF90C9600289125 /* VideoEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoEncoder.swift; sourceTree = "<group>"; };
+		FA9A76C92FF90C9600289125 /* ClientState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientState.swift; sourceTree = "<group>"; };
+		FA9A76CA2FF90C9600289125 /* ConnectedClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectedClient.swift; sourceTree = "<group>"; };
+		FA9A76CB2FF90C9600289125 /* DeviceStreamSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceStreamSettings.swift; sourceTree = "<group>"; };
+		FA9A76CC2FF90C9600289125 /* DisplayInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayInfo.swift; sourceTree = "<group>"; };
+		FA9A76CD2FF90C9600289125 /* KnownDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnownDevice.swift; sourceTree = "<group>"; };
+		FA9A76CE2FF90C9600289125 /* StreamSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamSettings.swift; sourceTree = "<group>"; };
+		FA9A76D12FF90C9600289125 /* NetworkServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkServer.swift; sourceTree = "<group>"; };
+		FA9A76D22FF90C9600289125 /* Protocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Protocol.swift; sourceTree = "<group>"; };
+		FA9A76D52FF90C9600289125 /* BetterDisplayService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetterDisplayService.swift; sourceTree = "<group>"; };
+		FA9A76D62FF90C9600289125 /* DeviceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceManager.swift; sourceTree = "<group>"; };
+		FA9A76D72FF90C9600289125 /* NetworkInterfaces.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkInterfaces.swift; sourceTree = "<group>"; };
+		FA9A76D82FF90C9600289125 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		FA9A76DA2FF90C9600289125 /* ClientSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientSession.swift; sourceTree = "<group>"; };
+		FA9A76DC2FF90C9600289125 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FA9A76DD2FF90C9600289125 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FA9A76DE2FF90C9600289125 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		FA9A77012FF90C9600289201 /* VideoCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoCodec.swift; sourceTree = "<group>"; };
+		FA9A77022FF90C9600289125 /* EncoderConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncoderConfig.swift; sourceTree = "<group>"; };
+		FA9A77042FF90C9600289125 /* VideoEncoding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoEncoding.swift; sourceTree = "<group>"; };
+		FA9A77082FF90C9600289125 /* Log.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
+		FA9E12D72F6D61DD00D43B69 /* FUD.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FUD.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAAA00032FF90C9600289125 /* DeviceInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceInfo.swift; sourceTree = "<group>"; };
+		FAAA00112FF90C9600289125 /* VirtualDisplayProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualDisplayProviding.swift; sourceTree = "<group>"; };
+		FAAA00122FF90C9600289125 /* CGVirtualDisplayService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CGVirtualDisplayService.swift; sourceTree = "<group>"; };
+		FAB9520F302DA49D0061AA5B /* DeviceCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceCoordinator.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FA9E12D42F6D61DD00D43B69 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FA9A76BE2FF90C9600289125 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FA9A76BA2FF90C9600289125 /* DeviceSettingsView.swift */,
+				FA9A76BB2FF90C9600289125 /* FUDApp.swift */,
+				FA9A76BC2FF90C9600289125 /* MainView.swift */,
+				FA9A76BD2FF90C9600289125 /* WindowManager.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FA9A76C32FF90C9600289125 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				FA9A76BF2FF90C9600289125 /* ScreenCapturerCGDisplay.swift */,
+				FA9A76C02FF90C9600289125 /* ScreenCapturerFactory.swift */,
+				FA9A76C12FF90C9600289125 /* ScreenCapturerSCKit.swift */,
+				FA9A76C22FF90C9600289125 /* ScreenCapturing.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		FA9A76C62FF90C9600289125 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				FA9A76C42FF90C9600289125 /* ServerController.swift */,
+				FA9A76C52FF90C9600289125 /* StreamingPipeline.swift */,
+				FAB9520F302DA49D0061AA5B /* DeviceCoordinator.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		FA9A76C82FF90C9600289125 /* Encoding */ = {
+			isa = PBXGroup;
+			children = (
+				FA9A76C72FF90C9600289125 /* VideoEncoder.swift */,
+				FA9A77042FF90C9600289125 /* VideoEncoding.swift */,
+			);
+			path = Encoding;
+			sourceTree = "<group>";
+		};
+		FA9A76CF2FF90C9600289125 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FA9A76C92FF90C9600289125 /* ClientState.swift */,
+				FA9A76CA2FF90C9600289125 /* ConnectedClient.swift */,
+				FA9A76CB2FF90C9600289125 /* DeviceStreamSettings.swift */,
+				FA9A76CC2FF90C9600289125 /* DisplayInfo.swift */,
+				FA9A76CD2FF90C9600289125 /* KnownDevice.swift */,
+				FAAA00032FF90C9600289125 /* DeviceInfo.swift */,
+				FA9A76CE2FF90C9600289125 /* StreamSettings.swift */,
+				FA9A77012FF90C9600289201 /* VideoCodec.swift */,
+				FA9A77022FF90C9600289125 /* EncoderConfig.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FA9A76D32FF90C9600289125 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				C4ADB2AF051C49C28C69A90B /* ClientDiscovery.swift */,
+				FA9A76D12FF90C9600289125 /* NetworkServer.swift */,
+				1A2B3C4D5E6F708192A0B0C2 /* DNSTXTQuery.c */,
+				1A2B3C4D5E6F708192A0B0C3 /* DNSTXTQuery.h */,
+				1A2B3C4D5E6F708192A0B0D2 /* DNSAddrsQuery.c */,
+				1A2B3C4D5E6F708192A0B0D3 /* DNSAddrsQuery.h */,
+				1A2B3C4D5E6F708192A0B0C4 /* FUD-Bridging-Header.h */,
+				FA9A76D22FF90C9600289125 /* Protocol.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		FA9A76D92FF90C9600289125 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FA9A77082FF90C9600289125 /* Log.swift */,
+				FA9A76D52FF90C9600289125 /* BetterDisplayService.swift */,
+				FAAA00112FF90C9600289125 /* VirtualDisplayProviding.swift */,
+				FAAA00122FF90C9600289125 /* CGVirtualDisplayService.swift */,
+				FA9A76D62FF90C9600289125 /* DeviceManager.swift */,
+				FA9A76D72FF90C9600289125 /* NetworkInterfaces.swift */,
+				FA9A76D82FF90C9600289125 /* NotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		FA9A76DB2FF90C9600289125 /* Streaming */ = {
+			isa = PBXGroup;
+			children = (
+				FA9A76DA2FF90C9600289125 /* ClientSession.swift */,
+			);
+			path = Streaming;
+			sourceTree = "<group>";
+		};
+		FA9A76DF2FF90C9600289125 /* FUD */ = {
+			isa = PBXGroup;
+			children = (
+				FA9A76BE2FF90C9600289125 /* App */,
+				FA9A76C32FF90C9600289125 /* Capture */,
+				FA9A76C62FF90C9600289125 /* Controller */,
+				FA9A76C82FF90C9600289125 /* Encoding */,
+				FA9A76CF2FF90C9600289125 /* Models */,
+				FA9A76D32FF90C9600289125 /* Network */,
+				FA9A76D92FF90C9600289125 /* Services */,
+				FA9A76DB2FF90C9600289125 /* Streaming */,
+				FA9A76DC2FF90C9600289125 /* Assets.xcassets */,
+				FA9A76DD2FF90C9600289125 /* Info.plist */,
+				FA9A76DE2FF90C9600289125 /* Localizable.xcstrings */,
+			);
+			path = FUD;
+			sourceTree = "<group>";
+		};
+		FA9E12CE2F6D61DD00D43B69 = {
+			isa = PBXGroup;
+			children = (
+				FA9A76DF2FF90C9600289125 /* FUD */,
+				FA9E12D82F6D61DD00D43B69 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FA9E12D82F6D61DD00D43B69 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FA9E12D72F6D61DD00D43B69 /* FUD.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FA9E12D62F6D61DD00D43B69 /* FUD */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA9E12E22F6D61DF00D43B69 /* Build configuration list for PBXNativeTarget "FUD" */;
+			buildPhases = (
+				FA9E12D32F6D61DD00D43B69 /* Sources */,
+				FA9E12D42F6D61DD00D43B69 /* Frameworks */,
+				FA9E12D52F6D61DD00D43B69 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FUD;
+			packageProductDependencies = (
+			);
+			productName = FUD;
+			productReference = FA9E12D72F6D61DD00D43B69 /* FUD.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FA9E12CF2F6D61DD00D43B69 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					FA9E12D62F6D61DD00D43B69 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = FA9E12D22F6D61DD00D43B69 /* Build configuration list for PBXProject "FUD" */;
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ru,
+			);
+			mainGroup = FA9E12CE2F6D61DD00D43B69;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FA9E12D82F6D61DD00D43B69 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FA9E12D62F6D61DD00D43B69 /* FUD */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA9E12D52F6D61DD00D43B69 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA9A76FA2FF90C9600289125 /* Assets.xcassets in Resources */,
+				FA9A76FB2FF90C9600289125 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FA9E12D32F6D61DD00D43B69 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA9A76E02FF90C9600289125 /* StreamSettings.swift in Sources */,
+				FA9A77022FF90C9600289202 /* VideoCodec.swift in Sources */,
+				FA9A76E12FF90C9600289125 /* Protocol.swift in Sources */,
+				1043F8E76DCB4C8B8CDB2F48 /* ClientDiscovery.swift in Sources */,
+				1A2B3C4D5E6F708192A0B0C1 /* DNSTXTQuery.c in Sources */,
+				1A2B3C4D5E6F708192A0B0D1 /* DNSAddrsQuery.c in Sources */,
+				FA9A76E32FF90C9600289125 /* VideoEncoder.swift in Sources */,
+				FA9A77012FF90C9600289125 /* EncoderConfig.swift in Sources */,
+				FA9A77072FF90C9600289125 /* Log.swift in Sources */,
+				FA9A77032FF90C9600289125 /* VideoEncoding.swift in Sources */,
+				FA9A76E42FF90C9600289125 /* FUDApp.swift in Sources */,
+				FA9A76E52FF90C9600289125 /* NetworkServer.swift in Sources */,
+				FA9A76E62FF90C9600289125 /* ConnectedClient.swift in Sources */,
+				FA9A76E72FF90C9600289125 /* StreamingPipeline.swift in Sources */,
+				FA9A76E82FF90C9600289125 /* DisplayInfo.swift in Sources */,
+				FA9A76E92FF90C9600289125 /* NotificationService.swift in Sources */,
+				FA9A76EA2FF90C9600289125 /* ScreenCapturerCGDisplay.swift in Sources */,
+				FA9A76EB2FF90C9600289125 /* KnownDevice.swift in Sources */,
+				FAAA00132FF90C9600289125 /* DeviceInfo.swift in Sources */,
+				FA9A76EC2FF90C9600289125 /* BetterDisplayService.swift in Sources */,
+				FAAA00012FF90C9600289125 /* VirtualDisplayProviding.swift in Sources */,
+				FAAA00022FF90C9600289125 /* CGVirtualDisplayService.swift in Sources */,
+				FA9A76ED2FF90C9600289125 /* DeviceStreamSettings.swift in Sources */,
+				FA9A76EE2FF90C9600289125 /* DeviceSettingsView.swift in Sources */,
+				FA9A76EF2FF90C9600289125 /* NetworkInterfaces.swift in Sources */,
+				FA9A76F12FF90C9600289125 /* ClientState.swift in Sources */,
+				FA9A76F22FF90C9600289125 /* ServerController.swift in Sources */,
+				FA9A76F32FF90C9600289125 /* ClientSession.swift in Sources */,
+				FA9A76F42FF90C9600289125 /* ScreenCapturerFactory.swift in Sources */,
+				FA9A76F52FF90C9600289125 /* ScreenCapturerSCKit.swift in Sources */,
+				FA9A76F62FF90C9600289125 /* MainView.swift in Sources */,
+				FA9A76F72FF90C9600289125 /* ScreenCapturing.swift in Sources */,
+				FA9A76F82FF90C9600289125 /* WindowManager.swift in Sources */,
+				FA9A76F92FF90C9600289125 /* DeviceManager.swift in Sources */,
+				FAB9520E302DA49D0061AA5A /* DeviceCoordinator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		FA9E12E02F6D61DF00D43B69 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7RS8DS68CZ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FA9E12E12F6D61DF00D43B69 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7RS8DS68CZ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		FA9E12E32F6D61DF00D43B69 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FUD/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FUD;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.duckyouryan.FUD;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "FUD/Network/FUD-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FA9E12E42F6D61DF00D43B69 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FUD/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FUD;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.duckyouryan.FUD;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "FUD/Network/FUD-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FA9E12D22F6D61DD00D43B69 /* Build configuration list for PBXProject "FUD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA9E12E02F6D61DF00D43B69 /* Debug */,
+				FA9E12E12F6D61DF00D43B69 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA9E12E22F6D61DF00D43B69 /* Build configuration list for PBXNativeTarget "FUD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA9E12E32F6D61DF00D43B69 /* Debug */,
+				FA9E12E42F6D61DF00D43B69 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FA9E12CF2F6D61DD00D43B69 /* Project object */;
+}

@@ -1,0 +1,15 @@
+#!/bin/sh
+APP_PATH="/Applications/FUD.app"
+
+# Восстанавливаем права
+chown -R root:admin "$APP_PATH"
+chmod -R 755 "$APP_PATH"
+chmod +x "$APP_PATH/FUD"
+
+# Регистрируем/обновляем иконку при КАЖДОЙ установке: иначе SpringBoard
+# вечно показывает версию из своего кэша (при upgrade $2 содержит
+# предыдущую версию, а иконка могла поменяться). uicache от root не
+# работает ("cannot open cache file. incorrect user?") - ему нужен mobile.
+su mobile -c "uicache -p $APP_PATH"
+
+exit 0

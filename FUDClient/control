@@ -1,0 +1,8 @@
+Package: com.duckyouryan.fud
+Name: FUD
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: FUD client for iOS
+Maintainer: duckyouryan
+Author: duckyouryan
+Section: Utilities
